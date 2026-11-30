@@ -10,12 +10,21 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.softuni.reactnativefavouriteplacessept2026",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -49,13 +58,19 @@
           }
         }
       ],
-       [
+      [
         "expo-file-system",
         {
           "supportsOpeningDocumentsInPlace": true,
           "enableFileSharing": true
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9937d3dc-e0d5-49e2-ac45-adf8041f9557"
+      }
+    },
+    "owner": "ipapazov"
   }
 }
