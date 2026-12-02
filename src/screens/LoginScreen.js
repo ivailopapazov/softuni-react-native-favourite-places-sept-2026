@@ -31,7 +31,7 @@ export default function LoginScreen() {
 
     return (
         <AuthLayout
-            title="Welcome back"
+            title="Welcome to Favourite Places"
             subtitle="Log in to see your favourite places"
             footer={
                 <Text style={styles.footerText}>
