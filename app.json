@@ -8,7 +8,10 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.softuni.reactnativefavouriteplacessept2026"
+      "bundleIdentifier": "com.softuni.reactnativefavouriteplacessept2026",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.softuni.reactnativefavouriteplacessept2026",

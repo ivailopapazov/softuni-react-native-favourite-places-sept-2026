@@ -1,5 +1,161 @@
+# Favourite Places App
+Save your favourite places to revisit and share with others.
 
+SoftUni - [React Native Course](https://softuni.bg/trainings/5152/react-native-october-2026) Final Project
+
+Link to specs
 
 ## Links
-EAS Link - [Link](https://expo.dev/accounts/ipapazov/projects/softuni-react-native-favourite-places-sept-2026/builds/f581118e-b825-4478-b6c4-723fdcad8740)
-Download - [APK]()
+* EAS - [Link](https://expo.dev/accounts/ipapazov/projects/softuni-react-native-favourite-places-sept-2026/builds/f581118e-b825-4478-b6c4-723fdcad8740)
+* Download - [APK]()
+* Release - [Page](https://github.com/ivailopapazov/softuni-react-native-favourite-places-sept-2026/releases/tag/v1.0.0)
+* Release - [APK](https://github.com/ivailopapazov/softuni-react-native-favourite-places-sept-2026/releases/download/v1.0.0/app-release.apk)
+ 
+## Installation
+`Steps to install and rum (as a developer)`
+
+## Functional Guide
+
+### 1. Project Overview
+
+**Application Name:**
+
+**Application Category / Topic:**
+
+(e.g. Finance, Fitness, Movies, Productivity, Travel)
+
+**Main Purpose (2–4 sentences):**
+
+Describe what the application is for and what problem it solves for the user.
+
+### 2. User Access & Permissions
+
+#### Guest (Not Authenticated)
+
+Describe what an unauthenticated user can access:
+
+- Available screens or actions:
+
+#### Authenticated User
+
+Describe what a logged-in user can access:
+
+- Main sections / tabs:
+- Details screens:
+- Create / Edit / Delete actions:
+
+### 3. Authentication & Session Handling
+
+#### Authentication Flow
+
+Explain step-by-step:
+
+1. What happens when the app starts
+2. How authentication status is checked
+3. What happens on successful login or registration
+4. What happens on logout
+
+#### Session Persistence
+
+- How is the user session stored?
+- How is automatic login handled after app restart?
+
+### 4. Navigation Structure
+
+#### Root Navigation Logic
+
+- How is navigation split between authenticated and unauthenticated users?
+
+#### Main Navigation
+
+Describe the main navigation structure:
+
+- Number and type of main sections (e.g. Tabs)
+
+#### Nested Navigation
+
+- Is there nested navigation (e.g. Stack inside a Tab)?
+- What type of screens are included?
+
+### 5. List → Details Flow
+
+#### List / Overview Screen
+
+- What type of data is displayed?
+- How does the user interact with the list?
+
+#### Details Screen
+
+- How is navigation triggered?
+- What data is received via route parameters?
+
+### 6. Data Source & Backend
+
+#### Backend Type
+
+- Simulated backend (MockAPI / DummyJSON)
+- Real backend (Firebase or equivalent)
+
+### 7. Data Operations (CRUD)
+
+Describe the implemented data operations:
+
+#### Read (GET)
+
+- Where is data fetched and displayed?
+
+#### Create (POST)
+
+- How does the user create new data?
+
+#### Update / Delete (Mutation)
+
+- Which operation is implemented (Update and/or Delete)?
+- How is the UI updated after the change?
+
+### 8. Forms & Validation
+
+#### Forms Used
+
+List all forms in the application:
+
+#### Validation Rules
+
+Describe at least three validated fields:
+
+- Field name and rules:
+- Field name and rules:
+- Field name with multiple validation rules:
+
+### 9. Native Device Features
+
+#### Used Native Feature(s)
+
+Select and describe at least one:
+
+- Camera / Image Picker
+- Location / Maps
+- Biometrics
+- Sensors
+
+#### Usage Description
+
+- Where is it used?
+- What functionality does it provide?
+
+### 10. Typical User Flow
+
+Describe a normal user journey through the app:
+
+1. ...
+2. ...
+3. ...
+4. ...
+
+### 11. Error & Edge Case Handling
+
+Describe how the app handles:
+
+- Authentication errors
+- Network or data errors
+- Empty or missing data states
